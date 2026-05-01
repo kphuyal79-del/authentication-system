@@ -1,11 +1,11 @@
-# 🔐 Authentication System API
+#  Authentication System API
 
 A secure backend authentication system built using **Node.js, Express, MongoDB, and JWT**.  
 This project demonstrates user registration, login, protected routes, and middleware-based authorization.
 
 ---
 
-## 🚀 Features
+##  Features
 
 - User Registration (with hashed passwords)
 - User Login with JWT Authentication
@@ -16,7 +16,7 @@ This project demonstrates user registration, login, protected routes, and middle
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Node.js**
 - **Express.js**
@@ -26,7 +26,7 @@ This project demonstrates user registration, login, protected routes, and middle
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 src/
@@ -49,7 +49,7 @@ src/
 
 ---
 
-## 🔑 API Endpoints
+## API Endpoints
 
 ### 1. Register User
 
@@ -89,7 +89,7 @@ POST /api/users/login
 
 ### 3. Get User by ID
 
-GET /api/users/:id
+GET /api/users/getUser/:id
 
 ---
 
@@ -104,7 +104,7 @@ Authorization: Bearer <token>
 
 ---
 
-## 🔐 Authentication Flow
+##  Authentication Flow
 
 1. User registers with email & password
 2. Password is hashed using bcrypt
@@ -115,7 +115,7 @@ Authorization: Bearer <token>
 
 ---
 
-## 🧠 Key Concepts Implemented
+##  Key Concepts Implemented
 
 - JWT-based authentication (stateless)
 - Middleware for route protection
@@ -125,7 +125,7 @@ Authorization: Bearer <token>
 
 ---
 
-## ⚙️ Environment Variables
+##  Environment Variables
 
 Create a `.env` file:
 
@@ -137,24 +137,24 @@ JWT_SECRET=your_secret_key
 
 ---
 
-## ▶️ Run Locally
+##  Run Locally
 
 ```bash
 git clone https://github.com/your-username/auth-system.git
-cd auth-system
+cd authentication-system
 npm install
 npm run dev
 ```
 
 ---
 
-## 🧪 Testing
+##  Testing
 
 Use **Postman** or similar tools to test endpoints.
 
 ---
 
-## 📌 Future Improvements
+##  Future Improvements
 
 - Refresh Tokens
 - Logout with token invalidation (blacklist)
@@ -164,7 +164,7 @@ Use **Postman** or similar tools to test endpoints.
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Krishna Phuyal**
 
@@ -172,7 +172,7 @@ Use **Postman** or similar tools to test endpoints.
 
 ---
 
-## ⭐ Why this Project?
+##  Why this Project?
 
 This project was built to demonstrate understanding of:
 - Backend authentication systems
